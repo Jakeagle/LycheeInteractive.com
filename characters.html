@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111014">
+    <meta name="description" content="Meet Bones, the Five Winds, and the guest stars of Lychee Interactive. Flip through the character lineup.">
+    <title>Meet the Characters — Lychee Interactive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="characters.css">
+  </head>
+  <body class="characters-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html#top" aria-label="Lychee Interactive home">
+        <img src="LCI_logo.png" alt="" width="50" height="50">
+        <span class="brand-name">Lychee <span>Interactive</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html#craft">What we do</a>
+        <a href="index.html#work">Our models</a>
+        <a href="index.html#studio">Meet Bones</a>
+        <a href="index.html#journal">Watch</a>
+        <a class="nav-cta" href="#cast">The characters <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="characters-hero">
+        <div class="characters-hero-glow" aria-hidden="true"></div>
+        <div class="page-width characters-hero-content">
+          <div class="eyebrow"><span class="status-dot"></span> Lychee Interactive / Character book</div>
+          <h1>Every character<br>has a <span>story.</span></h1>
+          <p>Meet Bones, our Superamic prototype, the Five Winds, and the guest stars who make every show their own.</p>
+          <a class="character-scroll-link" href="#cast">Turn the first page <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-caption"><span class="caption-dot"></span> Eight characters / one growing cast</div>
+      </section>
+
+      <section class="cast-section" id="cast">
+        <div class="page-width">
+          <div class="section-kicker section-kicker-light"><span>01 / Meet the cast</span><span class="kicker-rule"></span><span>Flip through the characters</span></div>
+          <div class="cast-heading">
+            <div>
+              <h2>Find your<br><span class="serif-accent">favorite.</span></h2>
+            </div>
+            <p>From the prototype on our workbench to the band and its guest stars, every character brings a different kind of energy to the stage.</p>
+          </div>
+
+          <div class="character-experience">
+            <aside class="character-index" aria-label="Character index">
+              <div class="index-heading"><span>IN THIS BOOK</span><span>08</span></div>
+              <nav class="character-picker" id="character-picker" aria-label="Choose a character">
+                <button class="character-choice is-current" type="button" data-index="0" aria-pressed="true"><span>01</span><span>Bones</span><span class="choice-mark">↗</span></button>
+                <button class="character-choice" type="button" data-index="1" aria-pressed="false"><span>02</span><span>Reid Lynxington</span><span class="choice-mark">↗</span></button>
+                <button class="character-choice" type="button" data-index="2" aria-pressed="false"><span>03</span><span>Billie Jeanette</span><span class="choice-mark">↗</span></button>
+                <button class="character-choice" type="button" data-index="3" aria-pressed="false"><span>04</span><span>Trent Talon</span><span class="choice-mark">↗</span></button>
+                <button class="character-choice" type="button" data-index="4" aria-pressed="false"><span>05</span><span>George “Wingnut”</span><span class="choice-mark">↗</span></button>
+                <button class="character-choice" type="button" data-index="5" aria-pressed="false"><span>06</span><span>Moody Puddles</span><span class="choice-mark">↗</span></button>
+                <button class="character-choice" type="button" data-index="6" aria-pressed="false"><span>07</span><span>Erin Kelly</span><span class="choice-mark">↗</span></button>
+                <button class="character-choice" type="button" data-index="7" aria-pressed="false"><span>08</span><span>Bobbie Miller</span><span class="choice-mark">↗</span></button>
+              </nav>
+              <a class="index-pdf-link" href="Lychee%20Interactive%20Character%20Booklet%20(4).pdf" target="_blank" rel="noreferrer">The full booklet (PDF) <span aria-hidden="true">↗</span></a>
+            </aside>
+
+            <article class="character-sheet" id="character-sheet" aria-live="polite" aria-atomic="true">
+              <div class="character-art">
+                <img id="character-image" src="https://i.ytimg.com/vi/HB55O_0Sk_8/maxresdefault.jpg" alt="Bones, Lychee Interactive’s Superamic prototype" fetchpriority="high">
+                <div class="art-shade" aria-hidden="true"></div>
+                <span class="art-edition">LYCHEE INTERACTIVE / ORIGINAL CHARACTERS</span>
+                <span class="art-count"><span id="current-count">01</span><span class="art-count-rule"></span>08</span>
+                <a class="art-video-link" id="character-video-link" href="https://www.youtube.com/@LycheeInteractive" target="_blank" rel="noreferrer">Meet Bones on YouTube <span aria-hidden="true">↗</span></a>
+              </div>
+              <div class="character-details">
+                <div class="character-overline"><span id="character-category">THE PROTOTYPE</span><span class="availability-tag" id="character-availability">MASCOT / IN DEVELOPMENT</span></div>
+                <h2 id="character-name">Bones</h2>
+                <p class="character-role" id="character-role">Superamic prototype</p>
+                <div class="character-facts">
+                  <div><span id="character-age-label">STATUS</span><strong id="character-age">Prototype</strong></div>
+                  <div><span>ON STAGE</span><strong id="character-position">Interactive character</strong></div>
+                  <div><span>MODEL</span><strong id="character-model">Superamic</strong></div>
+                </div>
+                <div class="character-story">
+                  <span class="story-label">THE STORY</span>
+                  <p id="character-story">Bones is Lychee Interactive’s prototype Superamic—and our mascot for now. He’s the hands-on testbed for the movement, interaction, and character that will shape future builds.</p>
+                </div>
+                <div class="character-personality">
+                  <span class="story-label">THE VIBE</span>
+                  <p id="character-personality">A curious work in progress, learning new moves with every test.</p>
+                </div>
+                <blockquote class="character-quote" id="character-quote">
+                  <span class="quote-mark" aria-hidden="true">“</span>
+                  <p>A curious work in progress, learning new moves with every test.</p>
+                  <cite>— A note from the workbench</cite>
+                </blockquote>
+                <div class="page-controls">
+                  <button class="page-arrow" id="previous-character" type="button" aria-label="Previous character" disabled><span aria-hidden="true">←</span><span>Previous</span></button>
+                  <span class="page-status"><span id="page-status">01</span> <span> / 08</span></span>
+                  <button class="page-arrow page-arrow-next" id="next-character" type="button" aria-label="Next character"><span>Next</span><span aria-hidden="true">→</span></button>
+                </div>
+                <div class="page-progress" role="progressbar" aria-label="Character book progress" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1">
+                  <span id="page-progress"></span>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="keyboard-hint"><span aria-hidden="true">←</span> <span aria-hidden="true">→</span> Use the arrow keys to turn pages</p>
+        </div>
+      </section>
+
+      <section class="five-winds-note">
+        <div class="page-width winds-note-content">
+          <div class="winds-note-mark" aria-hidden="true">✳</div>
+          <div><span class="section-kicker">The Five Winds / Band members & guest stars</span><p>Character availability and full specifications are in the official booklet.</p></div>
+          <a class="button button-primary" href="Lychee%20Interactive%20Character%20Booklet%20(4).pdf" target="_blank" rel="noreferrer">Read the full booklet <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width footer-main">
+        <a class="brand footer-brand" href="index.html#top" aria-label="Lychee Interactive home">
+          <img src="LCI_logo.png" alt="" width="46" height="46">
+          <span class="brand-name">Lychee <span>Interactive</span></span>
+        </a>
+        <span class="footer-tagline">AI animatronics with personality.</span>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="index.html#craft">What we do</a><a href="index.html#work">Models</a><a href="index.html#studio">Bones</a><a href="index.html#journal">Watch</a>
+        </nav>
+        <a class="back-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="page-width footer-bottom"><span>© <span id="year">2026</span> Lychee Interactive.</span><span>Built for a little wonder.</span></div>
+    </footer>
+
+    <script>
+      const characters = [
+        {
+          name: "Bones",
+          category: "The prototype",
+          role: "Superamic prototype",
+          age: "Prototype",
+          position: "Interactive character",
+          model: "Superamic",
+          availability: "Mascot / in development",
+          image: "https://i.ytimg.com/vi/HB55O_0Sk_8/maxresdefault.jpg",
+          imageAlt: "Bones, Lychee Interactive’s Superamic prototype",
+          story: "Bones is Lychee Interactive’s prototype Superamic—and our mascot for now. He’s the hands-on testbed for the movement, interaction, and character that will shape future builds.",
+          personality: "A curious work in progress, learning new moves with every test.",
+          video: "https://www.youtube.com/@LycheeInteractive",
+          videoLabel: "Meet Bones on YouTube"
+        },
+        {
+          name: "Reid Lynxington",
+          category: "The Five Winds / Lead",
+          role: "Lead guitar / singer",
+          ageLabel: "AGE",
+          age: "23",
+          position: "Lead guitar",
+          model: "Supertronic / Superamic",
+          availability: "Supertronic + Superamic",
+          image: "characters/reid-lynxington.webp",
+          imageAlt: "Illustration of Reid Lynxington playing electric guitar",
+          story: "Raised in Alaska by his grandfather, Reid learned grit, persistence, and guitar. Now he’s bringing his dry humor and quiet determination to a new stage with the Five Winds.",
+          personality: "Understated, loyal, and always ready with a perfectly timed joke.",
+          quote: "I didn’t know I had competition.",
+          cite: "Reid Lynxington"
+        },
+        {
+          name: "Billie Jeanette",
+          category: "The Five Winds / Rhythm",
+          role: "Acoustic / rhythm guitar",
+          ageLabel: "AGE",
+          age: "25",
+          position: "Rhythm guitar",
+          model: "Supertronic / Superamic",
+          availability: "Supertronic + Superamic",
+          image: "characters/billie-jeanette.webp",
+          imageAlt: "Illustration of Billie Jeanette singing and playing acoustic guitar",
+          story: "A Mobile, Alabama native with a doctorate in education, Billie chose a life on the floor with kids over the lecture hall. She brings the same care to the Five Winds.",
+          personality: "Warm, confident, and quick to make everyone feel at home.",
+          quote: "You want to sit a sec? I can grab you somethin’ to drink.",
+          cite: "Billie Jeanette"
+        },
+        {
+          name: "Trent Talon",
+          category: "The Five Winds / Bass",
+          role: "Bass guitar",
+          ageLabel: "AGE",
+          age: "22",
+          position: "Bass guitar",
+          model: "Supertronic / Superamic",
+          availability: "Supertronic + Superamic",
+          image: "characters/trent-talon.webp",
+          imageAlt: "Illustration of Trent Talon playing bass guitar",
+          story: "Born on the Southern California coast, Trent grew up with a skateboard under one arm and a guitar in the other. He joined the Five Winds for the music—and the friendly competition.",
+          personality: "Laid-back, quick-witted, and fiercely protective of his friends.",
+          quote: "Hey, don’t sweat it. You’ll get me next time... probably.",
+          cite: "Trent Talon"
+        },
+        {
+          name: "George “Wingnut” Harrison",
+          category: "The Five Winds / Drums",
+          role: "Drums",
+          ageLabel: "AGE",
+          age: "37",
+          position: "Drums",
+          model: "Supertronic / Superamic",
+          availability: "Supertronic + Superamic",
+          image: "characters/george-wingnut-harrison.webp",
+          imageAlt: "Illustration of George “Wingnut” Harrison behind his drum kit",
+          story: "Raised in eastern Kentucky, George became the person neighbors called when something broke. His knack for fixing things and his love of rhythm brought him to the Five Winds.",
+          personality: "Loud, generous, and happiest when he can help someone figure something out.",
+          quote: "Now hold on... I can fix that.",
+          cite: "George “Wingnut” Harrison"
+        },
+        {
+          name: "Moody Puddles",
+          category: "The Five Winds / Keys",
+          role: "Keyboard",
+          ageLabel: "AGE",
+          age: "72",
+          position: "Keyboard",
+          model: "Supertronic / Superamic",
+          availability: "Supertronic + Superamic",
+          image: "characters/moody-puddles.webp",
+          imageAlt: "Illustration of Moody Puddles playing piano",
+          story: "Born and raised in New Orleans, Moody grew up surrounded by jazz. After a lifetime of music, he joined the Five Winds to share what he loves with a new generation.",
+          personality: "Dry, exacting, and deeply committed to doing things right.",
+          quote: "If you’re gonna play it... play it right.",
+          cite: "Moody Puddles"
+        },
+        {
+          name: "Erin Kelly",
+          category: "Guest star / Singer",
+          role: "Singer",
+          ageLabel: "AGE",
+          age: "27",
+          position: "Guest-star vocals",
+          model: "Supertronic",
+          availability: "Supertronic only",
+          image: "characters/erin-kelly.webp",
+          imageAlt: "Illustration of Erin Kelly singing on stage",
+          story: "From Shannon, Ireland, Erin found her voice in the parish choir and carried it to stages across the country. Now she brings her powerful performances to the Five Winds.",
+          personality: "Independent, quick-witted, and kinder than she lets on.",
+          quote: "Oh, for heaven’s sake... are ya finished now?",
+          cite: "Erin Kelly"
+        },
+        {
+          name: "Bobbie Miller",
+          category: "Guest star / Singer",
+          role: "Singer",
+          ageLabel: "AGE",
+          age: "24",
+          position: "Guest-star vocals",
+          model: "Supertronic",
+          availability: "Supertronic only",
+          image: "characters/bobbie-miller.webp",
+          imageAlt: "Illustration of Bobbie Miller singing on stage",
+          story: "A San Francisco native, Bobbie walked away from a music industry that wanted to change her. With the Five Winds, she found a stage where authenticity matters more than fame.",
+          personality: "Reserved offstage, quietly funny, and all-in when the music starts.",
+          quote: "I don’t usually have much to say... until the music starts.",
+          cite: "Bobbie Miller"
+        }
+      ];
+
+      const sheet = document.querySelector("#character-sheet");
+      const image = document.querySelector("#character-image");
+      const choices = [...document.querySelectorAll(".character-choice")];
+      const previousButton = document.querySelector("#previous-character");
+      const nextButton = document.querySelector("#next-character");
+      const progress = document.querySelector(".page-progress");
+      let currentIndex = 0;
+      let isFlipping = false;
+
+      function renderCharacter(index) {
+        const character = characters[index];
+        currentIndex = index;
+        image.src = character.image;
+        image.alt = character.imageAlt;
+        document.querySelector("#character-category").textContent = character.category.toUpperCase();
+        document.querySelector("#character-availability").textContent = character.availability;
+        document.querySelector("#character-name").textContent = character.name;
+        document.querySelector("#character-role").textContent = character.role;
+        document.querySelector("#character-age-label").textContent = character.ageLabel || "STATUS";
+        document.querySelector("#character-age").textContent = character.age;
+        document.querySelector("#character-position").textContent = character.position;
+        document.querySelector("#character-model").textContent = character.model;
+        document.querySelector("#character-story").textContent = character.story;
+        document.querySelector("#character-personality").textContent = character.personality;
+        const quote = document.querySelector("#character-quote");
+        quote.hidden = !character.quote;
+        if (character.quote) {
+          quote.querySelector("p").textContent = character.quote;
+          quote.querySelector("cite").textContent = `— ${character.cite}`;
+        }
+        document.querySelector("#character-video-link").hidden = !character.video;
+        if (character.video) {
+          document.querySelector("#character-video-link").href = character.video;
+          document.querySelector("#character-video-link").textContent = `${character.videoLabel} ↗`;
+        }
+        document.querySelector("#current-count").textContent = String(index + 1).padStart(2, "0");
+        document.querySelector("#page-status").textContent = String(index + 1).padStart(2, "0");
+        previousButton.disabled = index === 0;
+        nextButton.disabled = index === characters.length - 1;
+        progress.setAttribute("aria-valuenow", String(index + 1));
+        document.querySelector("#page-progress").style.width = `${((index + 1) / characters.length) * 100}%`;
+        choices.forEach((choice, choiceIndex) => {
+          const isCurrent = choiceIndex === index;
+          choice.classList.toggle("is-current", isCurrent);
+          choice.setAttribute("aria-pressed", String(isCurrent));
+        });
+      }
+
+      function turnTo(index) {
+        if (isFlipping || index < 0 || index >= characters.length || index === currentIndex) {
+          return;
+        }
+
+        isFlipping = true;
+        sheet.classList.add("is-flipping");
+        window.setTimeout(() => {
+          renderCharacter(index);
+          sheet.classList.remove("is-flipping");
+          isFlipping = false;
+        }, 170);
+      }
+
+      previousButton.addEventListener("click", () => turnTo(currentIndex - 1));
+      nextButton.addEventListener("click", () => turnTo(currentIndex + 1));
+      choices.forEach((choice) => {
+        choice.addEventListener("click", () => turnTo(Number(choice.dataset.index)));
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.altKey || event.ctrlKey || event.metaKey) {
+          return;
+        }
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          turnTo(currentIndex - 1);
+        }
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          turnTo(currentIndex + 1);
+        }
+      });
+
+      const menuToggle = document.querySelector(".menu-toggle");
+      const primaryNav = document.querySelector(".primary-nav");
+      menuToggle.addEventListener("click", () => {
+        const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", String(!isOpen));
+        primaryNav.classList.toggle("is-open", !isOpen);
+      });
+      primaryNav.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          menuToggle.setAttribute("aria-expanded", "false");
+          primaryNav.classList.remove("is-open");
+        }
+      });
+      renderCharacter(currentIndex);
+      document.querySelector("#year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
